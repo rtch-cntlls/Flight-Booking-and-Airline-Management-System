@@ -10,7 +10,7 @@ This academic project was developed in 2024 using Laravel, Blade, and Bootstrap 
 |---|---|
 | Project Category | Full-Stack Web Application |
 | Application | Flight Booking and Airline Management System |
-| Developed | 2024 |
+| Developed | 2025 |
 | Platform | Web Application |
 
 ## Technology Stack
