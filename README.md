@@ -51,13 +51,13 @@ Make sure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/rtch-cntlls/e-rent.git
+   git clone https://github.com/rtch-cntlls/skyline.git
    ```
 
 2. Navigate to the project folder:
 
    ```bash
-   cd e-rent
+   cd skyline
    ```
 
 3. Install PHP dependencies:
